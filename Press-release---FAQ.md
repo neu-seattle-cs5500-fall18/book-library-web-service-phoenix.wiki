@@ -18,4 +18,4 @@ A: We will support UI portal and REST API of the service.
 
 Q: Who should I contact for this service?
 
-A: Please leave your feedback in issues, or please contact yu.jiah@husky.neu.edu and 
+A: Please leave your feedback in issues, or please contact yu.jiah@husky.neu.edu and chen.xiany@husky.neu.edu
