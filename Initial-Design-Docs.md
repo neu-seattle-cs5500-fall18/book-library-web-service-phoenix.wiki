@@ -23,7 +23,7 @@ Both of our team members are new to the above technologies. We have to start get
 ![design](https://user-images.githubusercontent.com/43191898/45894687-fb57c980-bd83-11e8-9d14-2a7158ec8edc.jpg)
  
 We will finally develop a client (front end) and the book server (back end). 
-The client will call the API through HTTP request and the server will do corresponding request. The database will store information about the books and the states of the books (how many copies left, how many were loaned out to whom, how many days need to return. etc)
+The client will call the API through HTTP request and the server will do corresponding response. The database will store information about the books and the states of the books (how many copies left, how many were loaned out to whom, how many days need to return. etc)
 
 # **Basic API functions:**
 Get, Post, Put, Delete
