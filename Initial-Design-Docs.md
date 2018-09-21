@@ -2,7 +2,7 @@
 
 We aimed at building a book library web service that presents a RESTful API for developers to call using HTTP. The API needs to be able to show features include but not limit to basic operations for users borrowing books in a real-life library. Data will be passed and return by JSON.
 
-# **Technologies we are going to use/needed to be learned**
+# **Technologies we are going to use**
 
 •	Python
 
