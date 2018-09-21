@@ -16,7 +16,7 @@ We aimed at building a book library web service that presents a RESTful API for 
 
 •	JSON (for API interoperability)
 
-Both of our team are new to the above technologies. We have to start getting familiar with them as the project goes on.
+Both of our team members are new to the above technologies. We have to start getting familiar with them as the project goes on.
 
 # **High-level architecture**
 
