@@ -25,8 +25,49 @@ Both of our team members are new to the above technologies. We have to start get
 We will finally develop a client (front end) and the book server (back end). 
 The client will call the API through HTTP request and the server will do corresponding response. The database will store information about the books and the states of the books (how many copies left, how many were loaned out to whom, how many days need to return. etc)
 
+# Table (Based on MySQL): 
+
+- **Users**:
+userId String
+
+- **Books**:
+bookId Integer, title String, year Integer, authorId String,  Genre String
+
+- **Ownership**:
+OwnershipId Integer, ownerId String, bookId Integer, conditions String
+
+- **Borrowing**:
+BorrowingId Integer, ownerId String, lenderId String, bookId Integer, status String, start Timestamp, end Timestamp
+
+- **Author**:
+authorId String, name String
+
+- **Rating**:
+raitingId Integer, userId String, rating Integer, comment String
+
+- **PrivateBookList**:
+userId String, listId Integer, bookId Integer
+
+
 # **Basic API functions:**
 Get, Post, Put, Delete
+
+- Create Book
+- Get Book
+- Delete Book
+- Search Book by XXXX
+- Add Rating on Book
+
+- Check Availability of Book
+- Request Borrowing Book
+- Respond to Borrowing request
+- Return Book
+
+- Create Private Book List
+- Get Private Book List	
+- Delete Private Book List		
+- Add Book to Private Book List	
+- Remove Book from Private Book List	
 
 # **Open questions?**
 
