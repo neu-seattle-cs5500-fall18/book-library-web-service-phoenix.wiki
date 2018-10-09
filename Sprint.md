@@ -13,3 +13,15 @@ The starting of the deploying on Heroku took some time due to some bugs and the 
 Need a more clear skeleton of our project.
 ### 1 or more thing you will improve this sprint
 Need to distribute tasks in order to avoid duplicate work and conflicts work flow on github or other control resources.
+
+# Date: Sep 29 - Oct 7, 2018
+### Team members present: 
+Jiahuan Yu, Xianyin Chen
+###  Tasks completed for current 
+- Finalized the initial design of Rest APIs and database table schema
+- Started to implement MySQL tables
+- Continuing learning Flask and its MySQL connector
+### Tasks for next Sprint
+- Implement all MySQL tables defined in the design doc
+- Implement entities and Flask-MySQL connector for the above tables in Python
+- Write Python unit tests for above functionalities
