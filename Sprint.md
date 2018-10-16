@@ -25,3 +25,13 @@ Jiahuan Yu, Xianyin Chen
 - Implement all MySQL tables defined in the design doc
 - Implement entities and Flask-MySQL connector for the above tables in Python
 - Write Python unit tests for above functionalities
+
+# Date: Sep 8 - Oct 15, 2018
+### Team members present: 
+Jiahuan Yu, Xianyin Chen
+###  Tasks completed for current 
+- Finished swagger API design
+### Tasks for next Sprint
+- Review Other group's designed API and improve our own swagger API
+- Start to implemented functions in the design doc
+- Implement all MySQL tables defined in the design doc
