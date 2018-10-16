@@ -33,5 +33,5 @@ Jiahuan Yu, Xianyin Chen
 - Finished swagger API design [https://app.swaggerhub.com/apis-docs/BookVector/API/1.0.0](https://app.swaggerhub.com/apis-docs/BookVector/API/1.0.0)
 ### Tasks for next Sprint
 - Review Other group's designed API and improve our own swagger API
-- Start to implemented functions in the design doc
+- Start to implemente functions in the design doc
 - Implement all MySQL tables defined in the design doc
