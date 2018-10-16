@@ -30,7 +30,7 @@ Jiahuan Yu, Xianyin Chen
 ### Team members present: 
 Jiahuan Yu, Xianyin Chen
 ###  Tasks completed for current 
-- Finished swagger API design
+- Finished swagger API design [https://app.swaggerhub.com/apis-docs/BookVector/API/1.0.0](https://app.swaggerhub.com/apis-docs/BookVector/API/1.0.0)
 ### Tasks for next Sprint
 - Review Other group's designed API and improve our own swagger API
 - Start to implemented functions in the design doc
