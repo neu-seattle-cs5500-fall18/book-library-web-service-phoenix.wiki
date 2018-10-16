@@ -26,7 +26,7 @@ Jiahuan Yu, Xianyin Chen
 - Implement entities and Flask-MySQL connector for the above tables in Python
 - Write Python unit tests for above functionalities
 
-# Date: Sep 8 - Oct 15, 2018
+# Date: Oct 8 - Oct 15, 2018
 ### Team members present: 
 Jiahuan Yu, Xianyin Chen
 ###  Tasks completed for current 
