@@ -35,3 +35,45 @@ Jiahuan Yu, Xianyin Chen
 - Review Other group's designed API and improve our own swagger API
 - Start to implemente functions in the design doc
 - Implement all MySQL tables defined in the design doc
+
+
+# Date: Oct 16 - Oct 23, 2018
+### Team members present: 
+Jiahuan Yu, Xianyin Chen
+###  Tasks completed for current 
+- Continued improving swagger API design [https://app.swaggerhub.com/apis-docs/BookVector/API/1.0.0](https://app.swaggerhub.com/apis-docs/BookVector/API/1.0.0)
+- Implemented all database tables defined in the design doc using SQLAlchemy
+### Tasks for next Sprint
+- Review Other group's designed API and improve our own swagger API
+- Start to implemente API request handlers using FLASK 
+- Start to deploy a postgresql server on heroku
+
+# Date: Oct 24 - Oct 31, 2018
+### Team members present: 
+Jiahuan Yu, Xianyin Chen
+###  Tasks completed for current 
+- Continued improving swagger API design [https://app.swaggerhub.com/apis-docs/BookVector/API/1.0.0](https://app.swaggerhub.com/apis-docs/BookVector/API/1.0.0)
+- Implemented all database tables defined in the design doc using SQLAlchemy
+### Tasks for next Sprint
+- Review Other group's designed API and improve our own swagger API
+- Start to implemente API request handlers using FLASK 
+- Start to deploy a postgresql server on heroku
+
+# Date: Nov 1 - Nov 9, 2018
+### Team members present: 
+Jiahuan Yu, Xianyin Chen
+###  Tasks completed for current 
+- Revised our Swagger design based on the feedback
+- Implemented most part of API request handlers using FLASK 
+### Tasks for next Sprint
+- Conitue to implemente API request handlers using FLASK 
+- Start to deploy a postgresql server on heroku
+
+# Date: Nov 10 - Nov 17, 2018
+### Team members present: 
+Jiahuan Yu, Xianyin Chen
+###  Tasks completed for current 
+- Implemented rest of API request handlers using FLASK-restplus and FLASK-login 
+- Deployed postgresql server on heroku and integrated it with the service
+### Tasks for next Sprint
+- Conitue to improving models and API request handlers code
