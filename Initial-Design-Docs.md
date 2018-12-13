@@ -28,22 +28,22 @@ The client will call the API through HTTP request and the server will do corresp
 # Table (Based on MySQL): 
 
 - **Users**:
-userId String
+userId String, userName String, email String, firstName String, lastName String, phone Integer
 
 - **Books**:
 bookId Integer, title String, year Integer, authorId String,  Genre String
 
-- **Ownership**:
-OwnershipId Integer, ownerId String, bookId Integer, conditions String
+- **Copy**:
+copyId Integer, bookId Integer, user String, status Integer
 
-- **Borrowing**:
-BorrowingId Integer, ownerId String, lenderId String, bookId Integer, status String, start Timestamp, end Timestamp
+- **Order**:
+orderId Integer, copyId Integer, copyOwner String, borrower String, orderStatus Integer, create timeStamp, modifired timeStamp, expired timeStamp
 
 - **Author**:
 authorId String, name String
 
-- **Rating**:
-raitingId Integer, userId String, rating Integer, comment String
+- **Notes**:
+noteId Integer, copyId Integer, noteContent String
 
 - **PrivateBookList**:
 userId String, listId Integer, bookId Integer
@@ -53,10 +53,10 @@ userId String, listId Integer, bookId Integer
 Get, Post, Put, Delete
 
 - Create Book
-- Get Book
-- Delete Book
-- Search Book by XXXX
-- Add Rating on Book
+- Get Book/Copy
+- Delete Book/Copy
+- Search Book/Copy by XXXX
+- Add/remove/update Note on Book
 
 - Check Availability of Book
 - Request Borrowing Book
@@ -68,6 +68,6 @@ Get, Post, Put, Delete
 - Delete Private Book List		
 - Add Book to Private Book List	
 - Remove Book from Private Book List	
+- Send reminders to borrowers 3 days before return date
 
-# **Open questions?**
 
