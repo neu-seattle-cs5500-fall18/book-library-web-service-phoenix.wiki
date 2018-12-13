@@ -77,3 +77,23 @@ Jiahuan Yu, Xianyin Chen
 - Deployed postgresql server on heroku and integrated it with the service
 ### Tasks for next Sprint
 - Conitue to improving models and API request handlers code
+
+# Date: Nov 18 - Nov 30, 2018
+### Team members present: 
+Jiahuan Yu, Xianyin Chen
+###  Tasks completed for current 
+- Add a database Notes and implement remove/update/add notes functions 
+- Successfully deployed the server on heroku: https://book-vector.herokuapp.com/
+### Tasks for next Sprint
+- Continue to improving models and API request handlers code (sending emails)
+- Update documentation
+
+# Date: Dec 1 - Dec 13, 2018
+### Team members present: 
+Jiahuan Yu, Xianyin Chen
+###  Tasks completed for current 
+- Finish sending reminder parts 
+- Update documentation
+- Test and make sure all APIs working on well and handling error with corresponding response codes.
+- Deploy well on heroku
+
